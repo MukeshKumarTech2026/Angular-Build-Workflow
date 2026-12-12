@@ -1,0 +1,5 @@
+name: Build My Angular App
+
+on: 
+  push:
+    branches: [ main ]
